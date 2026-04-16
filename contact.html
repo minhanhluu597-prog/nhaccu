@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên Hệ — SONATINE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;1,400&family=Josefin+Sans:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        :root{
+            --gold:#D4AF37;
+            --dark:#0A0A0A;
+            --dark2:#151515;
+            --cream:#F5F5F5;
+            --transition: all 0.4s ease;
+        }
+        body{
+            font-family:'Cormorant Garamond',serif;
+            background:var(--dark);
+            color:var(--cream);
+            margin:0;
+            padding-top:120px;
+            overflow-x:hidden;
+        }
+
+        /* Navigation */
+        nav{
+            position:fixed;
+            top:0;
+            width:100%;
+            z-index:1000;
+            padding:1.5rem 4rem;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            background:rgba(10,10,10,0.95);
+            border-bottom:1px solid rgba(212,175,55,0.1);
+            box-sizing:border-box;
+        }
+        .logo{font-size:1.8rem;letter-spacing:.3em;color:var(--gold);text-decoration:none;}
+        .nav-links{display:flex;gap:2.5rem;list-style:none;}
+        .nav-links a{
+            font-family:'Josefin Sans';
+            font-size:.7rem;
+            letter-spacing:.2em;
+            text-transform:uppercase;
+            color:var(--cream);
+            text-decoration:none;
+        }
+        .nav-links a:hover{color:var(--gold);}
+
+        /* Contact Section */
+        .contact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            padding: 4rem 2rem;
+        }
+
+        .contact-info h2 {
+            font-size: 3.5rem;
+            font-weight: 300;
+            margin-bottom: 2rem;
+        }
+        .contact-info h2 em { color: var(--gold); font-style: italic; }
+
+        .info-item {
+            margin-bottom: 2.5rem;
+        }
+        .info-item h4 {
+            font-family: 'Josefin Sans';
+            text-transform: uppercase;
+            color: var(--gold);
+            letter-spacing: 2px;
+            font-size: 0.8rem;
+            margin-bottom: 0.5rem;
+        }
+        .info-item p {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        /* Form */
+        form {
+            background: var(--dark2);
+            padding: 3rem;
+            border: 1px solid rgba(212,175,55,0.1);
+        }
+        .input-group {
+            margin-bottom: 1.5rem;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 1rem;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid rgba(212,175,55,0.3);
+            color: var(--cream);
+            font-family: 'Josefin Sans';
+            outline: none;
+            transition: .3s;
+        }
+        input:focus, textarea:focus {
+            border-bottom-color: var(--gold);
+        }
+        .submit-btn {
+            width: 100%;
+            padding: 1.2rem;
+            background: var(--gold);
+            color: var(--dark);
+            border: none;
+            font-family: 'Josefin Sans';
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 1rem;
+            transition: .3s;
+        }
+        .submit-btn:hover {
+            letter-spacing: 5px;
+            background: var(--cream);
+        }
+
+        footer {
+            text-align: center;
+            padding: 4rem;
+            font-family: 'Josefin Sans';
+            font-size: 0.7rem;
+            letter-spacing: 2px;
+            opacity: 0.5;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">SONATINE</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Trang Chủ</a></li>
+            <li><a href="products.html">Sản Phẩm</a></li>
+            <li><a href="detail.html">Tuyệt Tác</a></li>
+            <li><a href="gio hang.html">Giỏ Hàng</a></li>
+            <li><a href="contact.html">Liên Hệ</a></li>
+        </ul>
+    </nav>
+
+    <div class="contact-container">
+        <div class="contact-info">
+            <h2>Kết Nối <em>Âm Hưởng</em></h2>
+            <p style="margin-bottom: 3rem; opacity: 0.7; line-height: 1.8;">
+                Chúng tôi luôn sẵn sàng lắng nghe và đồng hành cùng quý nghệ sĩ trong hành trình tìm kiếm âm sắc hoàn hảo.
+            </p>
+
+            <div class="info-item">
+                <h4>Địa Chỉ</h4>
+                <p>Đường 36, Quận TH, Thành phố TH, Việt Nam</p>
+            </div>
+
+            <div class="info-item">
+                <h4>Số Điện Thoại</h4>
+                <p>0336363636</p>
+            </div>
+
+            <div class="info-item">
+                <h4>Thư Điện Tử</h4>
+                <p>ngan36@gmail.com</p>
+            </div>
+        </div>
+
+        <form onsubmit="event.preventDefault(); alert('Cảm ơn bạn! Yêu cầu của bạn đã được gửi đến Sonatine.');">
+            <div class="input-group">
+                <input type="text" placeholder="HỌ VÀ TÊN" required>
+            </div>
+            <div class="input-group">
+                <input type="email" placeholder="EMAIL" required>
+            </div>
+            <div class="input-group">
+                <textarea placeholder="NHẠC CỤ QUÝ KHÁCH QUAN TÂM" rows="5"></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Gửi Lời Nhắn</button>
+        </form>
+    </div>
+
+    <footer>
+        © 2026 SONATINE — NGHỆ THUẬT NHẠC CỤ CAO CẤP
+    </footer>
+</body>
+</html>

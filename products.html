@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sản Phẩm — SONATINE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;1,400&family=Josefin+Sans:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        :root{
+            --gold:#D4AF37;
+            --dark:#0A0A0A;
+            --dark2:#151515;
+            --cream:#F5F5F5;
+            --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        body{
+            font-family:'Cormorant Garamond',serif;
+            background:var(--dark);
+            color:var(--cream);
+            margin:0;
+            padding-top:120px;
+            overflow-x:hidden;
+        }
+
+        /* Navigation */
+        nav{
+            position:fixed;
+            top:0;
+            width:100%;
+            z-index:1000;
+            padding:1.5rem 4rem;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            background:rgba(10,10,10,0.95);
+            border-bottom:1px solid rgba(212,175,55,0.1);
+            box-sizing:border-box;
+        }
+        .logo{font-size:1.8rem;letter-spacing:.3em;color:var(--gold);text-decoration:none;}
+        .nav-links{display:flex;gap:2.5rem;list-style:none;}
+        .nav-links a{
+            font-family:'Josefin Sans';
+            font-size:.7rem;
+            letter-spacing:.2em;
+            text-transform:uppercase;
+            color:var(--cream);
+            text-decoration:none;
+            transition:.3s;
+        }
+        .nav-links a:hover{color:var(--gold);}
+
+        /* Product Grid */
+        .container { max-width: 1400px; margin: 0 auto; padding: 0 2rem; }
+        .section-title {
+            text-align: center;
+            font-size: 3.5rem;
+            font-weight: 300;
+            margin-bottom: 3rem;
+        }
+        .section-title em { color: var(--gold); font-style: italic; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            padding-bottom: 5rem;
+        }
+
+        .card {
+            background: var(--dark2);
+            border: 1px solid rgba(212,175,55,0.05);
+            padding: 1.5rem;
+            text-align: center;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+        .card:hover {
+            border-color: var(--gold);
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+        }
+
+        .img-container {
+            width: 100%;
+            height: 350px;
+            background: #000;
+            margin-bottom: 1.5rem;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+        
+        /* Chỗ để bạn chèn link ảnh */
+        .card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.7;
+            transition: var(--transition);
+        }
+        .card:hover img { opacity: 1; transform: scale(1.05); }
+
+        .card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+        }
+        .price {
+            color: var(--gold);
+            font-family: 'Josefin Sans';
+            font-weight: 300;
+            display: block;
+            margin-bottom: 1.5rem;
+            letter-spacing: 2px;
+        }
+
+        .buy-btn {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            text-decoration: none;
+            font-family: 'Josefin Sans';
+            font-size: 0.7rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: .3s;
+        }
+        .buy-btn:hover {
+            background: var(--gold);
+            color: var(--dark);
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">SONATINE</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Trang Chủ</a></li>
+            <li><a href="products.html">Sản Phẩm</a></li>
+            <li><a href="detail.html">Tuyệt Tác</a></li>
+            <li><a href="gio hang.html">Giỏ Hàng</a></li>
+            <li><a href="contact.html">Liên Hệ</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h2 class="section-title">Danh Mục <em>Tuyệt Tác</em></h2>
+        
+        <div class="grid">
+            <div class="card">
+                <div class="img-container">
+                    <img src="https://vietthanh.vn/wp-content/uploads/2023/11/paino-steinway-sons-a-188.webp" alt="Steinway Grand Piano">
+                </div>
+                <h3>Steinway Grand Piano</h3>
+                <span class="price">2.500.000.000 VND</span>
+                <a href="detail.html" class="buy-btn">Khám Phá Chi Tiết</a>
+            </div>
+
+            <div class="card">
+                <div class="img-container">
+                    <img src="https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7568x5046+0+0/resize/7568x5046!/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F91%2F30%2F4485daee43e796b8b6c1a1a7f833%2Fgettyimages-2196917388.jpg" alt="Stradivarius Heritage">
+                </div>
+                <h3>Stradivarius Violin</h3>
+                <span class="price">1.200.000.000 VND</span>
+                <a href="detail.html" class="buy-btn">Khám Phá Chi Tiết</a>
+            </div>
+
+            <div class="card">
+                <div class="img-container">
+                    <img src="https://nafiriguitar.com/cdn/shop/files/563F6579-A01A-4297-95D2-7A5774536F91.jpg?v=1734364827&width=1946" alt="Gibson Custom Guitar">
+                </div>
+                <h3>Gibson Custom 1959</h3>
+                <span class="price">180.000.000 VND</span>
+                <a href="detail.html" class="buy-btn">Khám Phá Chi Tiết</a>
+            </div>
+
+            <div class="card">
+                <div class="img-container">
+                    <img src="https://vietthanh.vn/wp-content/uploads/2024/07/ken-saxophone-eastman-eas850.webp" alt="Selmer Paris Saxophone">
+                </div>
+                <h3>Selmer Paris Alto Sax</h3>
+                <span class="price">210.000.000 VND</span>
+                <a href="detail.html" class="buy-btn">Khám Phá Chi Tiết</a>
+            </div>
+
+            <div class="card">
+                <div class="img-container">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/ClavecinRuckers%26Taskin.JPG" alt="Harpsichord Classic">
+                </div>
+                <h3>Harpsichord Baroque</h3>
+                <span class="price">850.000.000 VND</span>
+                <a href="detail.html" class="buy-btn">Khám Phá Chi Tiết</a>
+            </div>
+
+            <div class="card">
+                <div class="img-container">
+                    <img src="https://vietthanh.vn/wp-content/uploads/2024/12/dan-cello-eastman-raul-emiliani-vc928.webp" alt="Cello Masterpiece">
+                </div>
+                <h3>Montagnana Cello</h3>
+                <span class="price">950.000.000 VND</span>
+                <a href="detail.html" class="buy-btn">Khám Phá Chi Tiết</a>
+            </div>
+
+            <div class="card">
+                <div class="img-container">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9wJV5Nr9wGE4Cm9L7ytNaW_jCGye3NLBDgQ&s" alt="Concert Harp">
+                </div>
+                <h3>Lyon & Healy Gold Harp</h3>
+                <span class="price">1.100.000.000 VND</span>
+                <a href="detail.html" class="buy-btn">Khám Phá Chi Tiết</a>
+            </div>
+
+            <div class="card">
+                <div class="img-container">
+                    <img src="https://i.ebayimg.com/images/g/4KAAAOSw0iBnDbs7/s-l1200.jpg" alt="Handcrafted Flute">
+                </div>
+                <h3>Muramatsu 14K Gold Flute</h3>
+                <span class="price">450.000.000 VND</span>
+                <a href="detail.html" class="buy-btn">Khám Phá Chi Tiết</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
